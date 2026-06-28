@@ -438,6 +438,136 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "GSR:GSR_GroveHat_Connector"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "GSR_GroveHat"
+				(at 11.176 0.508 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GSR_GroveHat_Connector_0_1"
+				(rectangle
+					(start -3.81 5.08)
+					(end 3.81 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GSR_GroveHat_Connector_1_1"
+				(pin input line
+					(at -3.81 3.81 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -3.81 0 180)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -3.81 -3.81 180)
+					(length 2.54)
+					(name "SIG"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MLX90614ESF-AAA-000-TU:MLX90614ESF-AAA-000-TU"
 			(pin_names
 				(offset 1.016)
@@ -3252,6 +3382,12 @@
 		(uuid "9da105e8-c0f2-4fcd-a978-eb07f1665b42")
 	)
 	(junction
+		(at 97.79 170.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a845f3bb-f08a-48a9-9ad0-e5fd9f231167")
+	)
+	(junction
 		(at 33.02 110.49)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3336,6 +3472,16 @@
 			(type default)
 		)
 		(uuid "1075033e-b7af-4de0-801d-d018637f5794")
+	)
+	(wire
+		(pts
+			(xy 97.79 160.02) (xy 97.79 170.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18023102-9722-4d91-9beb-2ac0d6e71ef3")
 	)
 	(wire
 		(pts
@@ -3516,6 +3662,16 @@
 			(type default)
 		)
 		(uuid "412f088c-de2d-4d57-8806-77087ed9b7c3")
+	)
+	(wire
+		(pts
+			(xy 91.44 160.02) (xy 97.79 160.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ec02111-d6f5-446a-aca9-5fc0b59a253b")
 	)
 	(wire
 		(pts
@@ -3866,16 +4022,6 @@
 			(type default)
 		)
 		(uuid "d3850ada-e8d1-4a04-9d1f-80761f71ebc5")
-	)
-	(wire
-		(pts
-			(xy 71.12 182.88) (xy 71.12 184.15)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6544047-8727-460d-9cc2-f8f16a917580")
 	)
 	(wire
 		(pts
@@ -4369,6 +4515,85 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 72.39 170.18 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1eafedaf-5d94-4647-8018-c7e0ea27344c")
+		(property "Reference" "#PWR07"
+			(at 76.2 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 68.58 170.1799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 72.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 72.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 72.39 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "df039824-1182-4883-bff7-35cf64120188")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -5259,7 +5484,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "586c07ae-f024-4f60-9e9c-e0eb000f8648")
 		(property "Reference" "#PWR04"
 			(at 104.14 170.18 0)
@@ -5273,7 +5497,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 102.87 170.18 0)
+			(at 102.87 170.18 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5322,6 +5546,89 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "GSR:GSR_GroveHat_Connector")
+		(at 80.01 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "67d72f0a-9068-4123-84c6-138cdff6d35f")
+		(property "Reference" "U7"
+			(at 78.74 181.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 80.01 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 80.01 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 80.01 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 80.01 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "cb486daa-6363-43b4-b56f-ecdb58673fb8")
+		)
+		(pin "2"
+			(uuid "477bc665-fc0a-4d9a-bd76-ddc7c1a01c03")
+		)
+		(pin "1"
+			(uuid "f8915a1d-9651-4ae0-990a-207af6f23201")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "U7")
 					(unit 1)
 				)
 			)
@@ -6094,84 +6401,6 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 72.39 170.18 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ced3766a-c1cc-4848-a4be-a8ed13e84ee4")
-		(property "Reference" "#PWR07"
-			(at 76.2 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 67.31 170.18 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 72.39 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 72.39 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 72.39 170.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "57ac279e-1a9f-4aea-9d50-4365a363523e")
-		)
-		(instances
-			(project "Glasses PCB"
-				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "#PWR07")
 					(unit 1)
 				)
 			)
