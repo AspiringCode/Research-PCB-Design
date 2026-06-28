@@ -5,6 +5,425 @@
 	(uuid "bd12ab43-2a90-495e-b1ce-f25e475e6a0d")
 	(paper "A4")
 	(lib_symbols
+		(symbol "74xx:74AHCT125"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "74AHCT125"
+				(at 0 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "buffer 3State"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "DIP*W7.62mm* SO14* SSOP?14* TSSOP?14* SOIC*3.9x8.7mm*P1.27mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "74AHCT125_1_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input inverted
+					(at 0 -6.35 90)
+					(length 4.445)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74AHCT125_2_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input inverted
+					(at 0 -6.35 90)
+					(length 4.445)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin tri_state line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74AHCT125_3_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin tri_state line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at 0 -6.35 90)
+					(length 4.445)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74AHCT125_4_0"
+				(polyline
+					(pts
+						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin tri_state line
+					(at 7.62 0 180)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 3.81)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input inverted
+					(at 0 -6.35 90)
+					(length 4.445)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74AHCT125_5_0"
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 5.08)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "74AHCT125_5_1"
+				(rectangle
+					(start -5.08 7.62)
+					(end 5.08 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Analog_ADC:ADS1115IDGS"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -698,6 +1117,277 @@
 						)
 					)
 					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "LED:NeoPixel_THT"
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 5.08 5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right bottom)
+				)
+			)
+			(property "Value" "NeoPixel_THT"
+				(at 1.27 -5.715 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Footprint" ""
+				(at 1.27 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Datasheet" "https://www.adafruit.com/product/1938"
+				(at 2.54 -9.525 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+			)
+			(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "RGB LED NeoPixel addressable"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "LED*D5.0mm* LED*D8.0mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "NeoPixel_THT_0_0"
+				(text "RGB"
+					(at 2.286 -4.191 0)
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(symbol "NeoPixel_THT_0_1"
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 1.778 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -3.556) (xy 1.778 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.524) (xy 1.27 -2.54) (xy 1.27 -2.032)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -2.54) (xy 1.27 -3.556) (xy 1.27 -3.048)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 -1.016) (xy 3.683 -3.556) (xy 3.683 -4.064)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -1.524) (xy 2.667 -1.524) (xy 3.683 -3.556) (xy 4.699 -1.524)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.699 -3.556) (xy 2.667 -3.556)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 5.08 5.08)
+					(end -5.08 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "NeoPixel_THT_1_1"
+				(pin output line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "DOUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "DIN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2460,6 +3150,235 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Sensor_Audio:SPH0645LM4H"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "MK"
+				(at -7.62 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "SPH0645LM4H"
+				(at 1.27 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "microphone MEMS I2S 24bit Knowles SPH0645LM4H Crawford"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Knowles*SPH0645LM4H*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SPH0645LM4H_1_1"
+				(rectangle
+					(start -7.62 5.08)
+					(end 7.62 -5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -5.08 1.27) (xy -5.08 -1.27)
+					)
+					(stroke
+						(width 0.381)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center -3.81 0)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin input line
+					(at 10.16 2.54 180)
+					(length 2.54)
+					(name "WS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "SEL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "BCLK"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 7.62 270)
+					(length 2.54)
+					(name "VDD"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "DATA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Sensor_Motion:MPU-6050"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3504,6 +4423,12 @@
 		(uuid "64857d74-cf8b-45d3-959d-741e63fa975e")
 	)
 	(junction
+		(at 161.29 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6602e552-cc01-45f3-a444-da5038d234b8")
+	)
+	(junction
 		(at 142.24 118.11)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3520,6 +4445,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "75ecd8c7-9a50-4555-a4d8-42d3103dbf5a")
+	)
+	(junction
+		(at 151.13 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7b6c21a6-0259-478d-b693-315faae76bcf")
 	)
 	(junction
 		(at 21.59 138.43)
@@ -3540,12 +4471,6 @@
 		(uuid "9793fa9b-74a6-4c4a-89e4-e8704acb56ec")
 	)
 	(junction
-		(at 153.67 167.64)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9acdfb30-a155-4ff6-9d87-b982d6ac72a8")
-	)
-	(junction
 		(at 144.78 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3564,10 +4489,22 @@
 		(uuid "ac6148f3-76d6-4ce9-950f-0c9b42206307")
 	)
 	(junction
+		(at 153.67 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b02d108a-93d1-4e32-9606-9602187b5d90")
+	)
+	(junction
 		(at 97.79 173.99)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b100628b-b7b1-4461-bbd2-ecbf3e1cc09a")
+	)
+	(junction
+		(at 157.48 167.64)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b2d74cc9-517f-4353-b125-0165a60274a9")
 	)
 	(junction
 		(at 33.02 110.49)
@@ -3675,7 +4612,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 154.94) (xy 153.67 167.64)
+			(xy 153.67 151.13) (xy 153.67 167.64)
 		)
 		(stroke
 			(width 0)
@@ -3702,6 +4639,16 @@
 			(type default)
 		)
 		(uuid "18023102-9722-4d91-9beb-2ac0d6e71ef3")
+	)
+	(wire
+		(pts
+			(xy 165.1 153.67) (xy 165.1 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b5af2a8-3faf-4607-adfe-5bfe5f037a3c")
 	)
 	(wire
 		(pts
@@ -3795,7 +4742,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 147.32) (xy 153.67 130.81)
+			(xy 153.67 143.51) (xy 153.67 130.81)
 		)
 		(stroke
 			(width 0)
@@ -4005,7 +4952,17 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 154.94) (xy 161.29 167.64)
+			(xy 168.91 74.93) (xy 135.89 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b30463d-9f93-4ffc-9932-fc30ad0c38f9")
+	)
+	(wire
+		(pts
+			(xy 161.29 151.13) (xy 161.29 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4045,6 +5002,16 @@
 	)
 	(wire
 		(pts
+			(xy 168.91 88.9) (xy 168.91 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "611498ab-0af6-4dfb-bc80-0d79d9fa46dc")
+	)
+	(wire
+		(pts
 			(xy 52.07 95.25) (xy 52.07 88.9)
 		)
 		(stroke
@@ -4062,6 +5029,16 @@
 			(type default)
 		)
 		(uuid "62201e00-8e38-41db-ad0c-5146c910bf41")
+	)
+	(wire
+		(pts
+			(xy 151.13 95.25) (xy 151.13 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "62e930bb-86d7-4002-bc86-e72115c47579")
 	)
 	(wire
 		(pts
@@ -4125,6 +5102,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 88.9) (xy 168.91 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75393bdf-a7a8-4ac0-9454-482286360d93")
+	)
+	(wire
+		(pts
 			(xy 135.89 102.87) (xy 142.24 102.87)
 		)
 		(stroke
@@ -4142,6 +5129,16 @@
 			(type default)
 		)
 		(uuid "7716e8d8-a400-4cf1-bfc5-e9c864c14059")
+	)
+	(wire
+		(pts
+			(xy 165.1 69.85) (xy 135.89 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7be08d32-ea0c-408e-9c76-cfa42afb4e7e")
 	)
 	(wire
 		(pts
@@ -4215,6 +5212,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 83.82) (xy 140.97 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8e69878a-3753-4397-bb59-8a91f205259f")
+	)
+	(wire
+		(pts
 			(xy 40.64 138.43) (xy 40.64 139.7)
 		)
 		(stroke
@@ -4235,6 +5242,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 95.25) (xy 151.13 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "947a7f0b-adff-4274-9b43-6d1339b8cfcd")
+	)
+	(wire
+		(pts
 			(xy 130.81 132.08) (xy 130.81 130.81)
 		)
 		(stroke
@@ -4242,6 +5259,26 @@
 			(type default)
 		)
 		(uuid "95d0ba93-ba4c-4d2a-b5a7-496bcc907691")
+	)
+	(wire
+		(pts
+			(xy 165.1 163.83) (xy 165.1 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "979c6d8e-c9f1-4b45-bd85-442b528d465f")
+	)
+	(wire
+		(pts
+			(xy 161.29 167.64) (xy 165.1 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "987ec333-ebf3-4cc2-a423-4135eec63539")
 	)
 	(wire
 		(pts
@@ -4272,6 +5309,36 @@
 			(type default)
 		)
 		(uuid "9c8d36cb-31d3-4bf8-befb-5cc98bd88f0d")
+	)
+	(wire
+		(pts
+			(xy 151.13 76.2) (xy 151.13 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2d17c96-4cf2-42ce-a476-c819b340dda1")
+	)
+	(wire
+		(pts
+			(xy 157.48 167.64) (xy 161.29 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3aad5d3-527d-4ece-9bba-abfab42dc2ad")
+	)
+	(wire
+		(pts
+			(xy 157.48 163.83) (xy 157.48 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3de3748-4210-4faf-bd05-88add0ccf2ea")
 	)
 	(wire
 		(pts
@@ -4315,6 +5382,16 @@
 	)
 	(wire
 		(pts
+			(xy 161.29 83.82) (xy 161.29 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abcd2f89-76b8-44a5-9a04-2e9fb8719b2a")
+	)
+	(wire
+		(pts
 			(xy 86.36 186.69) (xy 86.36 182.88)
 		)
 		(stroke
@@ -4342,6 +5419,16 @@
 			(type default)
 		)
 		(uuid "b3cf2932-8a5f-440b-9674-7149f8ffb077")
+	)
+	(wire
+		(pts
+			(xy 161.29 72.39) (xy 135.89 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7fa5666-80bc-4482-9291-970e0aa4b727")
 	)
 	(wire
 		(pts
@@ -4425,7 +5512,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 147.32) (xy 161.29 132.08)
+			(xy 161.29 143.51) (xy 161.29 132.08)
 		)
 		(stroke
 			(width 0)
@@ -4482,6 +5569,16 @@
 			(type default)
 		)
 		(uuid "daf3077b-c827-4b8d-bd3d-28ee38169ab5")
+	)
+	(wire
+		(pts
+			(xy 151.13 153.67) (xy 165.1 153.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc97acef-a08f-476c-bb1c-0afb1b047af9")
 	)
 	(wire
 		(pts
@@ -4615,6 +5712,16 @@
 	)
 	(wire
 		(pts
+			(xy 151.13 156.21) (xy 157.48 156.21)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec785aa8-77e9-4790-9ba8-4b977d2aaaae")
+	)
+	(wire
+		(pts
 			(xy 139.7 49.53) (xy 139.7 52.07)
 		)
 		(stroke
@@ -4625,7 +5732,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 167.64) (xy 161.29 167.64)
+			(xy 153.67 167.64) (xy 157.48 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4662,6 +5769,26 @@
 			(type default)
 		)
 		(uuid "f4de6584-2dc0-4264-ad22-d7acc48fc6ab")
+	)
+	(wire
+		(pts
+			(xy 165.1 69.85) (xy 165.1 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f53ac28d-8ced-43b9-942c-9a7f08efda06")
+	)
+	(wire
+		(pts
+			(xy 165.1 86.36) (xy 161.29 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f60ab114-d831-4319-98af-1c9ed63d2d30")
 	)
 	(wire
 		(pts
@@ -4715,7 +5842,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 161.29 151.13 0)
+		(at 161.29 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4725,7 +5852,7 @@
 		(dnp no)
 		(uuid "062daffa-5d24-4d45-9d07-0dc2c6d11add")
 		(property "Reference" "C8"
-			(at 161.544 146.304 0)
+			(at 161.544 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4735,8 +5862,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "0.1uF"
-			(at 161.544 148.844 0)
+		(property "Value" "10nF"
+			(at 161.544 145.034 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4747,7 +5874,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.2552 154.94 0)
+			(at 162.2552 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4758,7 +5885,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 161.29 151.13 0)
+			(at 161.29 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4769,7 +5896,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 161.29 151.13 0)
+			(at 161.29 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4789,6 +5916,87 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 157.48 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "09cdf2c6-948b-4b7c-abeb-d0d0cee8bb99")
+		(property "Reference" "C9"
+			(at 157.734 155.194 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "0.1uF"
+			(at 157.734 157.734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 158.4452 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 157.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 157.48 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f4e7a92d-d6cd-4f7f-aa9c-0cd016e269b8")
+		)
+		(pin "2"
+			(uuid "f2a819d1-b936-4b47-90ff-e3a66d5a8e00")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5336,6 +6544,84 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "GSR_GroveHat1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 151.13 76.2 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "31957f94-7459-4635-a787-168167230fc3")
+		(property "Reference" "#PWR017"
+			(at 151.13 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 151.13 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 151.13 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "44e648d3-65c6-466a-8ee1-c6e0c6f9f5b6")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -6287,6 +7573,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 165.1 160.02 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "582d401d-ae7d-49ed-bf69-58f8d8759fff")
+		(property "Reference" "C10"
+			(at 165.354 155.194 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.2nF"
+			(at 165.354 157.734 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.0652 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 165.1 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 165.1 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9e45452c-b1fa-434e-b0f7-3e8d208448a7")
+		)
+		(pin "2"
+			(uuid "dcf48dd4-62c0-42c1-8353-8ae923afbeec")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "C10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 97.79 170.18 90)
 		(unit 1)
@@ -6364,8 +7731,124 @@
 		)
 	)
 	(symbol
+		(lib_id "74xx:74AHCT125")
+		(at 181.61 40.64 0)
+		(unit 3)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "62ef496b-b2ca-4d0f-8538-906b10e73416")
+		(property "Reference" "U7"
+			(at 181.61 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74AHCT125"
+			(at 181.61 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 181.61 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+			(at 181.61 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+			(at 181.61 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "de01308f-b1c3-47f3-8fbc-43b372d9aed1")
+		)
+		(pin "9"
+			(uuid "b06bee66-a773-4b34-a206-91328fc04edb")
+		)
+		(pin "2"
+			(uuid "a6f57ca1-8299-4858-95bd-2e7f320e60cf")
+		)
+		(pin "8"
+			(uuid "3cba18d0-b48d-4fae-9e41-102b1ebb562b")
+		)
+		(pin "7"
+			(uuid "a30bdbff-9b49-4fd9-b77e-ae32d31e07cc")
+		)
+		(pin "1"
+			(uuid "8ef55816-8ad0-4059-96a2-8ed670eec2b0")
+		)
+		(pin "3"
+			(uuid "91b424fa-426d-4f30-92ea-fb341bbdd470")
+		)
+		(pin "4"
+			(uuid "ce405b37-a72a-4213-8378-dfa3a1e44068")
+		)
+		(pin "6"
+			(uuid "6478355c-4d29-45e3-a34c-82b256591cbf")
+		)
+		(pin "10"
+			(uuid "120633cc-f857-4f9a-8cf5-2a5137087786")
+		)
+		(pin "11"
+			(uuid "a6d9e2d6-2fde-4f32-b620-3c3a3acd1fb6")
+		)
+		(pin "12"
+			(uuid "a000fd31-d113-4485-9b93-ed1acd72a3b0")
+		)
+		(pin "13"
+			(uuid "670765b7-4f64-4b76-a243-10afd68c57f3")
+		)
+		(pin "14"
+			(uuid "60b57e36-9445-4f41-ade7-fa29b63d4528")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "U7")
+					(unit 3)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 153.67 151.13 0)
+		(at 153.67 147.32 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6375,7 +7858,7 @@
 		(dnp no)
 		(uuid "6aca6b4d-bc72-45f5-be6c-6ea26787a00b")
 		(property "Reference" "C7"
-			(at 153.924 146.304 0)
+			(at 153.924 142.494 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6386,7 +7869,7 @@
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 153.924 148.844 0)
+			(at 153.924 145.034 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6397,7 +7880,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 154.6352 154.94 0)
+			(at 154.6352 151.13 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6408,7 +7891,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 153.67 151.13 0)
+			(at 153.67 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6419,7 +7902,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 153.67 151.13 0)
+			(at 153.67 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6760,6 +8243,122 @@
 		)
 	)
 	(symbol
+		(lib_id "74xx:74AHCT125")
+		(at 163.83 40.64 0)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8733d93e-9597-41a9-834c-83431476682f")
+		(property "Reference" "U7"
+			(at 163.83 31.75 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74AHCT125"
+			(at 163.83 34.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+			(at 163.83 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+			(at 163.83 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "de01308f-b1c3-47f3-8fbc-43b372d9aed1")
+		)
+		(pin "9"
+			(uuid "b06bee66-a773-4b34-a206-91328fc04edb")
+		)
+		(pin "2"
+			(uuid "a6f57ca1-8299-4858-95bd-2e7f320e60cf")
+		)
+		(pin "8"
+			(uuid "3cba18d0-b48d-4fae-9e41-102b1ebb562b")
+		)
+		(pin "7"
+			(uuid "a30bdbff-9b49-4fd9-b77e-ae32d31e07cc")
+		)
+		(pin "1"
+			(uuid "8ef55816-8ad0-4059-96a2-8ed670eec2b0")
+		)
+		(pin "3"
+			(uuid "91b424fa-426d-4f30-92ea-fb341bbdd470")
+		)
+		(pin "4"
+			(uuid "ce405b37-a72a-4213-8378-dfa3a1e44068")
+		)
+		(pin "6"
+			(uuid "6478355c-4d29-45e3-a34c-82b256591cbf")
+		)
+		(pin "10"
+			(uuid "120633cc-f857-4f9a-8cf5-2a5137087786")
+		)
+		(pin "11"
+			(uuid "a6d9e2d6-2fde-4f32-b620-3c3a3acd1fb6")
+		)
+		(pin "12"
+			(uuid "a000fd31-d113-4485-9b93-ed1acd72a3b0")
+		)
+		(pin "13"
+			(uuid "670765b7-4f64-4b76-a243-10afd68c57f3")
+		)
+		(pin "14"
+			(uuid "60b57e36-9445-4f41-ade7-fa29b63d4528")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "U7")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 142.24 120.65 0)
 		(unit 1)
@@ -6832,6 +8431,84 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 151.13 95.25 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8af3d8e5-1042-45d8-8323-9a4ee5fbe7f9")
+		(property "Reference" "#PWR018"
+			(at 151.13 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 151.13 100.33 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 151.13 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 151.13 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 151.13 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "7e03afa5-543a-48f8-93fd-c2eee5433245")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -7295,6 +8972,122 @@
 		)
 	)
 	(symbol
+		(lib_id "74xx:74AHCT125")
+		(at 157.48 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b3b018d5-c75d-4e56-a36e-d755f8ad673a")
+		(property "Reference" "U7"
+			(at 157.48 52.07 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "74AHCT125"
+			(at 157.48 54.61 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 157.48 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf"
+			(at 157.48 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Quadruple Bus Buffer Gates With 3-State Outputs"
+			(at 157.48 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "de01308f-b1c3-47f3-8fbc-43b372d9aed1")
+		)
+		(pin "9"
+			(uuid "b06bee66-a773-4b34-a206-91328fc04edb")
+		)
+		(pin "2"
+			(uuid "a6f57ca1-8299-4858-95bd-2e7f320e60cf")
+		)
+		(pin "8"
+			(uuid "3cba18d0-b48d-4fae-9e41-102b1ebb562b")
+		)
+		(pin "7"
+			(uuid "a30bdbff-9b49-4fd9-b77e-ae32d31e07cc")
+		)
+		(pin "1"
+			(uuid "8ef55816-8ad0-4059-96a2-8ed670eec2b0")
+		)
+		(pin "3"
+			(uuid "91b424fa-426d-4f30-92ea-fb341bbdd470")
+		)
+		(pin "4"
+			(uuid "ce405b37-a72a-4213-8378-dfa3a1e44068")
+		)
+		(pin "6"
+			(uuid "6478355c-4d29-45e3-a34c-82b256591cbf")
+		)
+		(pin "10"
+			(uuid "120633cc-f857-4f9a-8cf5-2a5137087786")
+		)
+		(pin "11"
+			(uuid "a6d9e2d6-2fde-4f32-b620-3c3a3acd1fb6")
+		)
+		(pin "12"
+			(uuid "a000fd31-d113-4485-9b93-ed1acd72a3b0")
+		)
+		(pin "13"
+			(uuid "670765b7-4f64-4b76-a243-10afd68c57f3")
+		)
+		(pin "14"
+			(uuid "60b57e36-9445-4f41-ade7-fa29b63d4528")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "U7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 67.31 179.07 0)
 		(unit 1)
@@ -7370,6 +9163,94 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "C6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:NeoPixel_THT")
+		(at 189.23 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c3edca8e-7f94-4c71-8f30-8f0e17683e1c")
+		(property "Reference" "D1"
+			(at 201.93 53.2698 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "NeoPixel_THT"
+			(at 201.93 55.8098 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 190.5 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://www.adafruit.com/product/1938"
+			(at 191.77 69.215 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
+			(at 189.23 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0370af9b-a34a-4515-b3c1-d481262f1ccd")
+		)
+		(pin "4"
+			(uuid "eefc767c-2b9f-466f-8c14-1eede8c27869")
+		)
+		(pin "3"
+			(uuid "34e01a93-66c9-40d9-be31-744d07056a06")
+		)
+		(pin "2"
+			(uuid "6bc8480f-479d-45d2-bc0c-4f7fd9a1791f")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -7757,6 +9638,100 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Sensor_Audio:SPH0645LM4H")
+		(at 151.13 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ff77fc78-3be0-4a70-892d-22d4aaf024bc")
+		(property "Reference" "MK1"
+			(at 153.2733 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SPH0645LM4H"
+			(at 153.2733 78.74 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Sensor_Audio:Knowles_SPH0645LM4H-6_3.5x2.65mm"
+			(at 151.13 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.knowles.com/docs/default-source/default-document-library/sph0645lm4h-1-datasheet.pdf"
+			(at 151.13 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Knowles MEMS Microphone, 24-bit I2S, 65 dBA SNR, LGA-6"
+			(at 151.13 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "5"
+			(uuid "d2c84de9-65dc-4174-9c63-e2bc4adf64d6")
+		)
+		(pin "3"
+			(uuid "afeb04e7-5a43-4550-9006-a7832001a85f")
+		)
+		(pin "1"
+			(uuid "757229a1-cca8-4e81-995d-f23bc2f80b8e")
+		)
+		(pin "6"
+			(uuid "ddcdc360-b265-4bb8-9725-88aac5d76f5a")
+		)
+		(pin "2"
+			(uuid "d7f08764-365d-4208-b5c4-9536530bacca")
+		)
+		(pin "4"
+			(uuid "2fc14491-d67e-4456-96b0-5705bbebac1b")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "MK1")
 					(unit 1)
 				)
 			)
