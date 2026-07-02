@@ -1197,7 +1197,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "LED:NeoPixel_THT"
+		(symbol "LED:WS2812B-2020"
 			(pin_names
 				(offset 0.254)
 			)
@@ -1217,7 +1217,7 @@
 					(justify right bottom)
 				)
 			)
-			(property "Value" "NeoPixel_THT"
+			(property "Value" "WS2812B-2020"
 				(at 1.27 -5.715 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1228,7 +1228,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
 				(at 1.27 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1240,7 +1240,7 @@
 					(justify left top)
 				)
 			)
-			(property "Datasheet" "https://www.adafruit.com/product/1938"
+			(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
 				(at 2.54 -9.525 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1252,7 +1252,7 @@
 					(justify left top)
 				)
 			)
-			(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
+			(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1263,7 +1263,7 @@
 					)
 				)
 			)
-			(property "ki_keywords" "RGB LED NeoPixel addressable"
+			(property "ki_keywords" "RGB LED NeoPixel Nano addressable"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1274,7 +1274,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "LED*D5.0mm* LED*D8.0mm*"
+			(property "ki_fp_filters" "LED*WS2812*-2020_PLCC4*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1285,7 +1285,7 @@
 					)
 				)
 			)
-			(symbol "NeoPixel_THT_0_0"
+			(symbol "WS2812B-2020_0_0"
 				(text "RGB"
 					(at 2.286 -4.191 0)
 					(effects
@@ -1295,7 +1295,7 @@
 					)
 				)
 			)
-			(symbol "NeoPixel_THT_0_1"
+			(symbol "WS2812B-2020_0_1"
 				(polyline
 					(pts
 						(xy 1.27 -2.54) (xy 1.778 -2.54)
@@ -1392,7 +1392,7 @@
 					)
 				)
 			)
-			(symbol "NeoPixel_THT_1_1"
+			(symbol "WS2812B-2020_1_1"
 				(pin output line
 					(at 7.62 0 180)
 					(length 2.54)
@@ -1414,7 +1414,7 @@
 				(pin power_in line
 					(at 0 -7.62 90)
 					(length 2.54)
-					(name "GND"
+					(name "VSS"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1429,10 +1429,10 @@
 						)
 					)
 				)
-				(pin power_in line
-					(at 0 7.62 270)
+				(pin input line
+					(at -7.62 0 0)
 					(length 2.54)
-					(name "VDD"
+					(name "DIN"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1447,10 +1447,10 @@
 						)
 					)
 				)
-				(pin input line
-					(at -7.62 0 0)
+				(pin power_in line
+					(at 0 7.62 270)
 					(length 2.54)
-					(name "DIN"
+					(name "VDD"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5113,6 +5113,12 @@
 		(uuid "25296f2f-bd3e-471a-9744-2f36f81245db")
 	)
 	(junction
+		(at 185.42 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "258ca200-29a1-4966-ab3d-066426e7567a")
+	)
+	(junction
 		(at 182.88 60.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5137,12 +5143,6 @@
 		(uuid "34ea07ad-48cb-4609-864d-3cf20977f304")
 	)
 	(junction
-		(at 185.42 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "37d4d838-b79c-40c7-826b-4e5c09d7c503")
-	)
-	(junction
 		(at 50.8 111.76)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5161,10 +5161,10 @@
 		(uuid "3f0797ea-1c00-4d38-87af-e4ea8e6048b2")
 	)
 	(junction
-		(at 228.6 149.86)
+		(at 246.38 149.86)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "557c8cb6-586f-4114-b9b8-08d52fe210f2")
+		(uuid "49328cef-e51f-4366-a88c-6b28ead88f6b")
 	)
 	(junction
 		(at 142.24 110.49)
@@ -5177,12 +5177,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5622ebb4-9cff-4011-af75-ca95e2ca0607")
-	)
-	(junction
-		(at 250.19 132.08)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "56a100e1-519e-4c15-94c1-a5de71c929e3")
 	)
 	(junction
 		(at 74.93 57.15)
@@ -5213,6 +5207,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5da2f4e7-5fa6-4e14-988b-b1271b9abd41")
+	)
+	(junction
+		(at 250.19 132.08)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "60f64bad-9b0e-4d22-bc63-cea1744e1219")
 	)
 	(junction
 		(at 130.81 130.81)
@@ -5299,6 +5299,12 @@
 		(uuid "89a3bb6e-f658-4ae6-8732-c44ddd372427")
 	)
 	(junction
+		(at 228.6 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8f51bef3-9b0f-42da-b70c-23db36add0c0")
+	)
+	(junction
 		(at 142.24 107.95)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5321,6 +5327,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e82de28-af04-4def-a204-229bc01c04f2")
+	)
+	(junction
+		(at 190.5 149.86)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9ead3ef1-ff00-4bc0-bcfa-758a4e983ecb")
 	)
 	(junction
 		(at 246.38 132.08)
@@ -5429,18 +5441,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e0c8982f-b346-43d4-8533-639b61e81369")
-	)
-	(junction
-		(at 190.5 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e35d718c-ffd7-4320-abf9-4c2ac6397ea0")
-	)
-	(junction
-		(at 246.38 149.86)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e5e86810-0c29-4196-98ac-a4e33b7eb86b")
 	)
 	(junction
 		(at 50.8 138.43)
@@ -5966,7 +5966,7 @@
 	)
 	(wire
 		(pts
-			(xy 259.08 132.08) (xy 250.19 132.08)
+			(xy 246.38 132.08) (xy 250.19 132.08)
 		)
 		(stroke
 			(width 0)
@@ -7026,6 +7026,16 @@
 	)
 	(wire
 		(pts
+			(xy 185.42 132.08) (xy 190.5 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8ae0276-f9d8-4c3c-a4bc-92e15922576c")
+	)
+	(wire
+		(pts
 			(xy 50.8 111.76) (xy 55.88 111.76)
 		)
 		(stroke
@@ -7176,16 +7186,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 132.08) (xy 190.5 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d3a46f0b-ecbf-4763-bcf8-214f6204ede0")
-	)
-	(wire
-		(pts
 			(xy 214.63 55.88) (xy 226.06 55.88)
 		)
 		(stroke
@@ -7283,6 +7283,16 @@
 			(type default)
 		)
 		(uuid "e12abaec-d11b-423a-aecb-1ab2fb0616eb")
+	)
+	(wire
+		(pts
+			(xy 250.19 132.08) (xy 259.08 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e1b41d0c-efe3-476b-a234-a16fe3dfe5c7")
 	)
 	(wire
 		(pts
@@ -7523,16 +7533,6 @@
 			(type default)
 		)
 		(uuid "f7da9f4c-034b-4eaa-83dc-52c8f99c6375")
-	)
-	(wire
-		(pts
-			(xy 246.38 132.08) (xy 250.19 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f8f288f1-2b79-4770-bc0f-4760fd32f8a6")
 	)
 	(wire
 		(pts
@@ -8064,6 +8064,93 @@
 		)
 	)
 	(symbol
+		(lib_id "LED:WS2812B-2020")
+		(at 190.5 142.24 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "0a283199-3e04-460d-843f-afe4b77a0211")
+		(property "Reference" "D14"
+			(at 191.008 160.782 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B-2020"
+			(at 191.008 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 189.23 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 187.96 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 190.5 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e340c12-74a2-4e68-acd3-0c1e05e4028e")
+		)
+		(pin "3"
+			(uuid "d3efb000-1b42-4e6b-8639-261c0ef5c9fd")
+		)
+		(pin "4"
+			(uuid "be5ae765-96e7-4ccd-a4a8-9d453abf8913")
+		)
+		(pin "2"
+			(uuid "a2c08631-81bb-4a6f-9384-05ca2c03ab92")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "MLX90614ESF-AAA-000-TU:MLX90614ESF-AAA-000-TU")
 		(at 39.37 162.56 180)
 		(unit 1)
@@ -8521,93 +8608,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:NeoPixel_THT")
-		(at 190.5 142.24 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "19069045-139f-439e-b8db-81df01038000")
-		(property "Reference" "D7"
-			(at 191.008 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NeoPixel_THT"
-			(at 191.008 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 189.23 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.adafruit.com/product/1938"
-			(at 187.96 132.715 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
-			(at 190.5 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "524a3af6-ef6e-4ab0-a48c-26bebcc5ef7d")
-		)
-		(pin "4"
-			(uuid "cc194df1-c75c-4f4d-b257-e06cb8349f53")
-		)
-		(pin "3"
-			(uuid "3c81fda3-1262-4c1d-8b8f-632fb0be8a98")
-		)
-		(pin "2"
-			(uuid "d1f383a5-2223-4cc1-bdca-09722a47810b")
-		)
-		(instances
-			(project "Glasses PCB"
-				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "D7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 182.88 50.8 180)
 		(unit 1)
@@ -8929,6 +8929,93 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "GSR_GroveHat1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B-2020")
+		(at 208.28 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2fa88747-f5d9-4f4b-9c1e-a0dfd2449618")
+		(property "Reference" "D11"
+			(at 208.28 104.902 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B-2020"
+			(at 208.28 107.442 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 209.55 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 210.82 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 208.28 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "55658827-b053-4370-8d3c-7cf43dd36d19")
+		)
+		(pin "3"
+			(uuid "2189bee3-31e3-4648-ad1c-dcaab34eb9b2")
+		)
+		(pin "4"
+			(uuid "040751c5-eb0f-4f78-80b6-50b00e1bef7a")
+		)
+		(pin "2"
+			(uuid "f9131ae6-794e-48ec-925f-90f96942f610")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -10122,8 +10209,8 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:NeoPixel_THT")
-		(at 228.6 142.24 180)
+		(lib_id "LED:WS2812B-2020")
+		(at 250.19 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10131,9 +10218,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "49eec861-e800-421c-a4d4-79b4d74f7345")
-		(property "Reference" "D6"
-			(at 229.108 160.02 0)
+		(uuid "4956c836-08a7-4a9f-b9c1-5263228d07bc")
+		(property "Reference" "D13"
+			(at 250.19 104.902 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10142,8 +10229,8 @@
 				)
 			)
 		)
-		(property "Value" "NeoPixel_THT"
-			(at 229.108 157.48 0)
+		(property "Value" "WS2812B-2020"
+			(at 250.19 107.442 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10152,8 +10239,8 @@
 				)
 			)
 		)
-		(property "Footprint" ""
-			(at 227.33 134.62 0)
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 251.46 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10164,8 +10251,8 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.adafruit.com/product/1938"
-			(at 226.06 132.715 0)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 252.73 133.985 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10176,8 +10263,8 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
-			(at 228.6 142.24 0)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 250.19 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10188,21 +10275,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "c0ef364c-8373-493c-b5bc-7ff1b540555a")
-		)
-		(pin "4"
-			(uuid "430b2298-6b65-4d8b-af1e-3c1589f41f85")
+			(uuid "05b4b723-ee7f-4bf7-bea7-1fe790d3cefc")
 		)
 		(pin "3"
-			(uuid "4ef96c70-f6a3-4521-9664-3c6194a19239")
+			(uuid "ac77891c-cfcb-4f88-83ba-b7b333c9f0d8")
+		)
+		(pin "4"
+			(uuid "3995e9e2-d832-4016-874b-0443079f7c6e")
 		)
 		(pin "2"
-			(uuid "8cc03563-4e3a-4ce2-b9e2-ad951c37f77b")
+			(uuid "e0746902-dddd-4fd9-b52b-21571775c4d7")
 		)
 		(instances
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "D6")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -11004,93 +11091,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:NeoPixel_THT")
-		(at 208.28 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ef01038-e599-41fa-b96d-b93f43742903")
-		(property "Reference" "D2"
-			(at 208.28 104.14 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NeoPixel_THT"
-			(at 208.28 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 209.55 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.adafruit.com/product/1938"
-			(at 210.82 133.985 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
-			(at 208.28 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "37a76bdb-9540-4d1b-b7d6-f221ea5ef370")
-		)
-		(pin "4"
-			(uuid "f826489e-20f0-4d75-bbb8-35c878c29bb6")
-		)
-		(pin "3"
-			(uuid "1826dc03-5cfd-4e55-ab70-fa71de3f1d23")
-		)
-		(pin "2"
-			(uuid "139452e4-d424-45ce-86a1-5d4cd007559e")
-		)
-		(instances
-			(project "Glasses PCB"
-				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "D2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "74xGxx:SN74LVC1G125DBV")
 		(at 165.1 100.33 0)
 		(unit 1)
@@ -11736,93 +11736,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:NeoPixel_THT")
-		(at 250.19 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "83456738-96cc-4cfb-ac7e-5b129d036e88")
-		(property "Reference" "D4"
-			(at 250.444 105.156 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NeoPixel_THT"
-			(at 250.444 107.696 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 251.46 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.adafruit.com/product/1938"
-			(at 252.73 133.985 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
-			(at 250.19 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6aef4b62-4d1a-49a1-8bac-5e2f80ba09db")
-		)
-		(pin "4"
-			(uuid "34bc3705-fa37-421d-be27-cd0d0c32173b")
-		)
-		(pin "3"
-			(uuid "b6f72bd0-4a21-42cc-b9df-a0604a9e37c8")
-		)
-		(pin "2"
-			(uuid "30bd3ebc-bbfc-4548-bec7-bf0542cbd4b5")
-		)
-		(instances
-			(project "Glasses PCB"
-				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 250.19 115.57 0)
 		(unit 1)
@@ -11895,6 +11808,93 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "#PWR026")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B-2020")
+		(at 246.38 142.24 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86ca3d75-aa39-49c6-949b-420b33e8412b")
+		(property "Reference" "D17"
+			(at 246.888 160.782 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B-2020"
+			(at 246.888 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 245.11 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 243.84 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 246.38 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d7b955bc-76d8-42eb-8e6a-3c4d9eced50f")
+		)
+		(pin "3"
+			(uuid "e8e8a934-f2a6-4434-a31c-e112e32bc476")
+		)
+		(pin "4"
+			(uuid "45e559e1-89b1-4e14-90f7-436dd649a1f7")
+		)
+		(pin "2"
+			(uuid "02f80415-a11e-4b04-84a6-5847da42c709")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -12382,7 +12382,7 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:NeoPixel_THT")
+		(lib_id "LED:WS2812B-2020")
 		(at 208.28 142.24 180)
 		(unit 1)
 		(body_style 1)
@@ -12391,9 +12391,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "96550501-12a1-498e-bca8-cdd6b350507b")
-		(property "Reference" "D5"
-			(at 208.788 160.02 0)
+		(uuid "93c6444d-a415-4086-baae-9cdb6304e8ec")
+		(property "Reference" "D15"
+			(at 208.788 160.782 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12402,8 +12402,8 @@
 				)
 			)
 		)
-		(property "Value" "NeoPixel_THT"
-			(at 208.788 157.48 0)
+		(property "Value" "WS2812B-2020"
+			(at 208.788 158.242 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12412,7 +12412,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
 			(at 207.01 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -12424,7 +12424,7 @@
 				(justify left top)
 			)
 		)
-		(property "Datasheet" "https://www.adafruit.com/product/1938"
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
 			(at 205.74 132.715 0)
 			(hide yes)
 			(show_name no)
@@ -12436,7 +12436,7 @@
 				(justify left top)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
 			(at 208.28 142.24 0)
 			(hide yes)
 			(show_name no)
@@ -12448,21 +12448,21 @@
 			)
 		)
 		(pin "1"
-			(uuid "c683d715-1dd4-483a-b185-346f93ccc23d")
-		)
-		(pin "4"
-			(uuid "d2c11545-be56-4305-b8fd-37bc442c33ac")
+			(uuid "519eedbc-1bfe-4fdc-b5b2-f5fe56770863")
 		)
 		(pin "3"
-			(uuid "f7972e93-fa5d-4b3b-9f47-bae2039d598c")
+			(uuid "d7e9a34e-bb5a-4d14-90a2-97a1f3dae3ff")
+		)
+		(pin "4"
+			(uuid "0310094f-f501-490d-8d19-e53547a013fa")
 		)
 		(pin "2"
-			(uuid "01363aa4-0dca-47f5-8079-1c784ee0f4fe")
+			(uuid "cba5288a-600d-4fb6-a50b-08dd0ee3bf1e")
 		)
 		(instances
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "D5")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -13160,6 +13160,180 @@
 		)
 	)
 	(symbol
+		(lib_id "LED:WS2812B-2020")
+		(at 228.6 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b96380a8-404f-4a83-ac71-9af8d193a181")
+		(property "Reference" "D12"
+			(at 228.6 104.902 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B-2020"
+			(at 228.6 107.442 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 229.87 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 231.14 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 228.6 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "952c5b11-3c05-40ec-bd2d-d9728c442ba5")
+		)
+		(pin "3"
+			(uuid "0aaf47a7-20cd-4167-86bb-06d8bbd7f0b5")
+		)
+		(pin "4"
+			(uuid "84c6cf52-6890-409b-b7f2-83a0e3f30512")
+		)
+		(pin "2"
+			(uuid "38f71167-43f8-4b26-b50f-1a92661fa843")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B-2020")
+		(at 228.6 142.24 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "bfe27d22-339d-407f-83d1-629c3eab0ca2")
+		(property "Reference" "D16"
+			(at 229.108 160.782 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B-2020"
+			(at 229.108 158.242 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 227.33 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 226.06 132.715 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 228.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "751f3403-1aca-4224-ae47-ce3efe132baf")
+		)
+		(pin "3"
+			(uuid "3482558f-73df-4c5b-ac0f-b5f792bd6899")
+		)
+		(pin "4"
+			(uuid "1a37b0f8-3ad6-4caf-bd4b-189972cf0dc6")
+		)
+		(pin "2"
+			(uuid "efdcacb5-4de4-4e9f-9d37-e96dd9584743")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "D16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 241.3 149.86 270)
 		(unit 1)
@@ -13241,93 +13415,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:NeoPixel_THT")
-		(at 185.42 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c3edca8e-7f94-4c71-8f30-8f0e17683e1c")
-		(property "Reference" "D1"
-			(at 176.784 128.27 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NeoPixel_THT"
-			(at 176.784 130.81 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 186.69 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.adafruit.com/product/1938"
-			(at 187.96 133.985 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
-			(at 185.42 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0370af9b-a34a-4515-b3c1-d481262f1ccd")
-		)
-		(pin "4"
-			(uuid "eefc767c-2b9f-466f-8c14-1eede8c27869")
-		)
-		(pin "3"
-			(uuid "34e01a93-66c9-40d9-be31-744d07056a06")
-		)
-		(pin "2"
-			(uuid "6bc8480f-479d-45d2-bc0c-4f7fd9a1791f")
-		)
-		(instances
-			(project "Glasses PCB"
-				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "D1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 222.25 149.86 270)
 		(unit 1)
@@ -13403,93 +13490,6 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "C16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:NeoPixel_THT")
-		(at 228.6 124.46 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ca0ef2bb-0609-4029-b84b-983012f8cde8")
-		(property "Reference" "D3"
-			(at 228.854 105.156 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NeoPixel_THT"
-			(at 228.854 107.696 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 229.87 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.adafruit.com/product/1938"
-			(at 231.14 133.985 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
-			(at 228.6 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6bb88470-8ab5-4d4e-ac74-89595f4c7ac6")
-		)
-		(pin "4"
-			(uuid "54ba61f2-3796-438f-a0af-e6e472f8cbba")
-		)
-		(pin "3"
-			(uuid "a781014e-87f8-4bfc-a364-1c4d1882572a")
-		)
-		(pin "2"
-			(uuid "cd42a085-da74-45b7-97c4-02d7034082d6")
-		)
-		(instances
-			(project "Glasses PCB"
-				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -13649,6 +13649,93 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "LED:WS2812B-2020")
+		(at 185.42 124.46 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "d1ab05a8-729d-4a27-a08c-67c63ac09e9f")
+		(property "Reference" "D10"
+			(at 173.99 129.032 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "WS2812B-2020"
+			(at 173.99 131.572 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
+			(at 186.69 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
+			(at 187.96 133.985 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
+			(at 185.42 124.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8c81df9-5760-4c70-b474-fd1982209381")
+		)
+		(pin "3"
+			(uuid "1aab8c58-bced-4477-adc5-e471fc1e71c2")
+		)
+		(pin "4"
+			(uuid "49987442-9da3-47f0-a92b-edbe04fda5e2")
+		)
+		(pin "2"
+			(uuid "6784c9c1-0b27-4aaa-8a6a-fb03e9d36f02")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -14212,93 +14299,6 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "R5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:NeoPixel_THT")
-		(at 246.38 142.24 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f8f9f47b-54eb-4fa6-b34c-74bfb8df6e06")
-		(property "Reference" "D8"
-			(at 246.888 160.02 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NeoPixel_THT"
-			(at 246.888 157.48 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 245.11 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Datasheet" "https://www.adafruit.com/product/1938"
-			(at 243.84 132.715 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller, 5mm/8mm LED package"
-			(at 246.38 142.24 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d067c030-8cee-46bf-8060-ac83eef719a4")
-		)
-		(pin "4"
-			(uuid "296d6908-dabc-41e9-ad85-9fb93ad12cce")
-		)
-		(pin "3"
-			(uuid "1f982050-6f31-4186-9d5d-154099841161")
-		)
-		(pin "2"
-			(uuid "808969e3-3b5e-492b-9ffc-b7655670f3af")
-		)
-		(instances
-			(project "Glasses PCB"
-				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "D8")
 					(unit 1)
 				)
 			)

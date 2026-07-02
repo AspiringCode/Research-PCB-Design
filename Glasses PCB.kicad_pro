@@ -648,7 +648,7 @@
         "uuid": "bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
       }
     ],
-    "used_designators": "D1-9,#PWR1-37,M1,GSR_GroveHat1,U1-8,C1-22,R1-5,MK1,Q1-2,SW1",
+    "used_designators": "D1-17,#PWR1-37,M1,GSR_GroveHat1,U1-8,C1-22,R1-5,MK1,Q1-2,SW1",
     "variants": []
   },
   "sheets": [
