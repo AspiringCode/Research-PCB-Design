@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CustomParts")(type "KiCad")(uri "C:/Users/pragy/Documents/High School Work/11th Grade/Research PCB Continuation/CustomParts.kicad_sym")(options "")(descr "Generic parts not present in the cached schematic library set"))
+)
