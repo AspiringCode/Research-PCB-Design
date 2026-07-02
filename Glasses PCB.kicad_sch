@@ -472,6 +472,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "CustomParts:D_Generic"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 2.54 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Generic"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic diode"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode flyback schottky"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Generic_0_1"
+				(rectangle
+					(start -2.54 -2.54)
+					(end 2.54 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Generic_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -588,6 +711,183 @@
 				)
 			)
 			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
 				(pin passive line
 					(at 0 3.81 270)
 					(length 2.794)
@@ -4601,12 +4901,6 @@
 		)
 	)
 	(junction
-		(at 208.28 55.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "02d6c60f-4fb6-4fb9-a0c7-5f6c98079b9a")
-	)
-	(junction
 		(at 142.24 113.03)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4617,6 +4911,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f61b07c-6ba6-485a-a927-010314d7743a")
+	)
+	(junction
+		(at 214.63 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14a9bf42-fcc9-4b87-aa1f-99a567048c69")
 	)
 	(junction
 		(at 66.04 158.75)
@@ -4689,12 +4989,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3f0797ea-1c00-4d38-87af-e4ea8e6048b2")
-	)
-	(junction
-		(at 208.28 68.58)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4b5c2e66-c42c-4d47-b268-d93ce4fbb87a")
 	)
 	(junction
 		(at 228.6 149.86)
@@ -4811,10 +5105,22 @@
 		(uuid "7df9d56c-def4-4544-9ab1-7aac8d049bb6")
 	)
 	(junction
+		(at 208.28 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "80beb321-499e-4875-86d2-e903a5585b32")
+	)
+	(junction
 		(at 208.28 115.57)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "816d826a-9a7c-4af3-a804-75893c2eaf4a")
+	)
+	(junction
+		(at 208.28 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "81e1ec67-1355-4ac9-94b3-728d789e1d10")
 	)
 	(junction
 		(at 135.89 130.81)
@@ -4895,6 +5201,18 @@
 		(uuid "b659a577-1052-4bdc-9dea-7973d0c9c2ce")
 	)
 	(junction
+		(at 214.63 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "baba745a-564a-4a0c-aa57-75a574cb8a56")
+	)
+	(junction
+		(at 226.06 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c5421451-52fd-4522-9e4f-ebbdc01191c2")
+	)
+	(junction
 		(at 237.49 132.08)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4917,6 +5235,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d21728d2-7fe7-400b-883c-c82779243e8b")
+	)
+	(junction
+		(at 226.06 68.58)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "db046fad-dcd3-4a6c-95cf-af5de56c024d")
 	)
 	(junction
 		(at 259.08 132.08)
@@ -4987,12 +5311,24 @@
 		(uuid "07ad1bc1-297b-4b4e-97db-da6af250243a")
 	)
 	(no_connect
+		(at 86.36 180.34)
+		(uuid "0f098f33-4c4f-4d94-91e3-e5f9026e961d")
+	)
+	(no_connect
 		(at 74.93 69.85)
 		(uuid "14a1931d-e5ce-4f62-a9c1-71be9eff227f")
 	)
 	(no_connect
+		(at 88.9 180.34)
+		(uuid "1fd39686-0e9c-41f1-a729-d2263eacda84")
+	)
+	(no_connect
 		(at 74.93 87.63)
 		(uuid "237320a0-c536-4f70-8bb0-793f92582846")
+	)
+	(no_connect
+		(at 91.44 180.34)
+		(uuid "2fbb2e6e-3987-41e0-bc33-d3485a8ccd8d")
 	)
 	(no_connect
 		(at 74.93 77.47)
@@ -5037,15 +5373,6 @@
 	(no_connect
 		(at 74.93 97.79)
 		(uuid "ea109563-0d5e-4936-b6d1-f5b66f6a4e7c")
-	)
-	(bus_entry
-		(at 102.87 165.1)
-		(size 2.54 2.54)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4e3c41c1-a60e-4b06-bff7-a4482e871372")
 	)
 	(wire
 		(pts
@@ -5159,6 +5486,26 @@
 	)
 	(wire
 		(pts
+			(xy 233.68 67.31) (xy 233.68 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "139000ef-65e9-4fc4-a13e-5a2b0475403c")
+	)
+	(wire
+		(pts
+			(xy 226.06 55.88) (xy 233.68 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "139ead39-9031-4ece-ad0e-f36931ea0e34")
+	)
+	(wire
+		(pts
 			(xy 153.67 151.13) (xy 153.67 167.64)
 		)
 		(stroke
@@ -5186,6 +5533,16 @@
 			(type default)
 		)
 		(uuid "18023102-9722-4d91-9beb-2ac0d6e71ef3")
+	)
+	(wire
+		(pts
+			(xy 233.68 68.58) (xy 226.06 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ab469ff-9e70-44f2-9ea4-693f28108d30")
 	)
 	(wire
 		(pts
@@ -5319,6 +5676,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 68.58) (xy 214.63 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2bcd9966-207a-4b7c-8792-a6cce16ede76")
+	)
+	(wire
+		(pts
 			(xy 33.02 88.9) (xy 33.02 110.49)
 		)
 		(stroke
@@ -5409,7 +5776,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 66.04) (xy 217.17 68.58)
+			(xy 214.63 66.04) (xy 214.63 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6129,6 +6496,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 66.04) (xy 226.06 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "913dd89e-f19e-4f8f-82c4-a3343d4e7331")
+	)
+	(wire
+		(pts
 			(xy 175.26 82.55) (xy 175.26 69.85)
 		)
 		(stroke
@@ -6166,6 +6543,16 @@
 			(type default)
 		)
 		(uuid "979c6d8e-c9f1-4b45-bd85-442b528d465f")
+	)
+	(wire
+		(pts
+			(xy 214.63 55.88) (xy 214.63 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "982e89eb-fb1a-41a9-a5a7-6af305b43f27")
 	)
 	(wire
 		(pts
@@ -6216,6 +6603,16 @@
 			(type default)
 		)
 		(uuid "9bf8bf1b-12d6-4aea-b4c6-53e1c7d39392")
+	)
+	(wire
+		(pts
+			(xy 214.63 53.34) (xy 214.63 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c18a438-6c48-4cb1-9a9b-9c5e2de2221f")
 	)
 	(wire
 		(pts
@@ -6379,7 +6776,7 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 68.58) (xy 208.28 68.58)
+			(xy 214.63 68.58) (xy 208.28 68.58)
 		)
 		(stroke
 			(width 0)
@@ -6566,6 +6963,26 @@
 			(type default)
 		)
 		(uuid "d3a46f0b-ecbf-4763-bcf8-214f6204ede0")
+	)
+	(wire
+		(pts
+			(xy 214.63 55.88) (xy 226.06 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d467a10b-7199-4ccf-9538-2797ce2f01ef")
+	)
+	(wire
+		(pts
+			(xy 233.68 57.15) (xy 233.68 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d546104f-fa14-46ad-974c-82a2163473b7")
 	)
 	(wire
 		(pts
@@ -6859,6 +7276,16 @@
 	)
 	(wire
 		(pts
+			(xy 226.06 58.42) (xy 226.06 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6794bd8-6714-4e27-add2-df80882f0e78")
+	)
+	(wire
+		(pts
 			(xy 246.38 132.08) (xy 250.19 132.08)
 		)
 		(stroke
@@ -7071,6 +7498,86 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 195.58 115.57 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "069683a7-b075-488d-9b72-b88bf11ff644")
+		(property "Reference" "C11"
+			(at 194.691 107.95 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "1000uF"
+			(at 194.691 110.49 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 199.39 114.6048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 195.58 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 195.58 115.57 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "34429c5a-12fd-4b95-bfcf-6a56406c0ffd")
+		)
+		(pin "1"
+			(uuid "f5ef4899-acf5-4ca7-9495-91d294da8a3b")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -8900,7 +9407,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 217.17 62.23 0)
+		(at 214.63 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8910,7 +9417,7 @@
 		(dnp no)
 		(uuid "44079441-df4e-4022-8be7-d79fd2b4602b")
 		(property "Reference" "C19"
-			(at 220.472 57.404 0)
+			(at 217.932 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8920,8 +9427,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
-			(at 220.472 59.944 0)
+		(property "Value" "0.1uF"
+			(at 217.932 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8932,7 +9439,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 218.1352 66.04 0)
+			(at 215.5952 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8943,7 +9450,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 62.23 0)
+			(at 214.63 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8954,7 +9461,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 217.17 62.23 0)
+			(at 214.63 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9460,6 +9967,88 @@
 		)
 	)
 	(symbol
+		(lib_id "CustomParts:D_Generic")
+		(at 233.68 62.23 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4c71bc66-4831-445e-a7b3-2b164b983803")
+		(property "Reference" "D9"
+			(at 237.49 60.9599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Flyback Diode"
+			(at 237.49 63.4999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal"
+			(at 228.6 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic diode"
+			(at 223.52 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "8f370042-b972-42a1-b00c-6df1ebd56e6d")
+		)
+		(pin "1"
+			(uuid "234680a6-efdb-44b8-8dd0-eea739fc5fe5")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 40.64 139.7 0)
 		(unit 1)
@@ -9690,6 +10279,87 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C_Polarized")
+		(at 226.06 62.23 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5d0f6484-ccc4-4c9b-8182-29f7d89c96ed")
+		(property "Reference" "C21"
+			(at 219.456 62.992 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "20uF"
+			(at 219.456 65.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 225.0948 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 226.06 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 226.06 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "a69c9c10-d8a9-4a75-8df8-161a42f0141f")
+		)
+		(pin "1"
+			(uuid "faad7552-f33b-47db-87cd-2bcddd966e31")
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(reference "C21")
 					(unit 1)
 				)
 			)
@@ -11014,7 +11684,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10nF"
+		(property "Value" "0.1uF"
 			(at 200.914 47.498 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11473,87 +12143,6 @@
 			(project "Glasses PCB"
 				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
 					(reference "D5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 195.58 115.57 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "96df9efa-6877-471c-8f02-e70ed56c1f1a")
-		(property "Reference" "C11"
-			(at 190.754 115.316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1000uF"
-			(at 193.294 115.316 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 199.39 114.6048 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 195.58 115.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2f556f9d-31ba-4468-be1e-927959773c70")
-		)
-		(pin "2"
-			(uuid "8da7b47e-c17b-4529-8d9f-01f2fb1b6378")
-		)
-		(instances
-			(project "Glasses PCB"
-				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
-					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -13237,7 +13826,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 217.17 58.42 180)
+		(at 214.63 53.34 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13248,7 +13837,7 @@
 		(fields_autoplaced yes)
 		(uuid "fac4bee9-4497-4285-8b44-943c78ce589e")
 		(property "Reference" "#PWR034"
-			(at 217.17 52.07 0)
+			(at 214.63 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13259,7 +13848,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 217.17 53.34 0)
+			(at 214.63 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13269,7 +13858,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 217.17 58.42 0)
+			(at 214.63 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13280,7 +13869,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 217.17 58.42 0)
+			(at 214.63 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13291,7 +13880,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 217.17 58.42 0)
+			(at 214.63 53.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
