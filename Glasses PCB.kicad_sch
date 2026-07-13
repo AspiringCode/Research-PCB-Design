@@ -18952,6 +18952,52 @@
 			)
 		)
 	)
+	(sheet
+		(at 210.82 15.24)
+		(size 53.34 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9a19e774-3bd6-4ef2-abfb-027f39c27620")
+		(property "Sheetname" "Left Temple"
+			(at 210.82 14.5284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "left_temple.kicad_sch"
+			(at 210.82 43.7646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Glasses PCB"
+				(path "/bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
+					(page "2")
+				)
+			)
+		)
+	)
 	(sheet_instances
 		(path "/"
 			(page "1")
