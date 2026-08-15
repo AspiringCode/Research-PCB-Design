@@ -648,7 +648,7 @@
         "uuid": "bd12ab43-2a90-495e-b1ce-f25e475e6a0d"
       }
     ],
-    "used_designators": "D1-18,#PWR1-66,M1-2,GSR_GroveHat1-2,U1-13,C1-48,R1-15,MK1,Q1-2,SW1-2,BT1-2,J1-3",
+    "used_designators": "D1-26,#PWR1-88,M1-2,GSR_GroveHat1-3,U1-17,C1-60,R1-19,MK1,Q1-2,SW1-3,BT1-2,J1-4",
     "variants": []
   },
   "sheets": [
@@ -659,6 +659,14 @@
     [
       "9a19e774-3bd6-4ef2-abfb-027f39c27620",
       "Left Temple"
+    ],
+    [
+      "067ce030-b2f7-4146-9c66-2faf59a27bf9",
+      "front temple"
+    ],
+    [
+      "9a6a2375-1e25-4d0f-b28d-ce306da5e552",
+      "Right Temple"
     ]
   ],
   "text_variables": {},
