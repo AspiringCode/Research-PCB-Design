@@ -1,0 +1,230 @@
+(footprint "Nidec_Copal_CAS-120B"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Slide Switch, SMD, Nidec CAS-120B gull-wing (B-type pad outline), https://www.nidec-components.com/e/catalog/switch/cas.pdf")
+	(tags "SMD slide switch Nidec CAS 120B ")
+	(property "Reference" "REF**"
+		(at 0 -3.7 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ca3d73f0-acaa-471f-9b49-5c1481464b41")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Nidec_Copal_CAS-120B"
+		(at 0 3.7 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "041d751c-edc3-44b2-b7c1-e4edde0ee42c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b814f6e-fb91-449e-8197-aa664bce88ec")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "91d49aac-260b-469e-9045-27086e221c81")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.36 -2.81)
+		(end 1.36 -2.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "944f731e-aa48-495e-b06c-73405b4d10a4")
+	)
+	(fp_line
+		(start -1.36 -2.55)
+		(end -1.9 -2.55)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "bc1b20b3-f498-4dc2-ad6f-aa66f3ecf0f8")
+	)
+	(fp_line
+		(start -1.36 -2.55)
+		(end -1.36 -2.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f7cb9c73-7d66-46f6-8fa2-45121456a446")
+	)
+	(fp_line
+		(start -1.36 -0.98)
+		(end -1.36 0.98)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "074053a6-155d-49a0-b94e-ea41dd8d53c5")
+	)
+	(fp_line
+		(start -1.36 2.81)
+		(end -1.36 2.55)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8f4601ba-a67a-4d29-b69c-4d0fe3e6e8aa")
+	)
+	(fp_line
+		(start 1.35 2.81)
+		(end -1.35 2.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "125903da-4b27-4d4f-91af-5f663ad844c5")
+	)
+	(fp_line
+		(start 1.36 -2.81)
+		(end 1.36 -0.8)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b63e4772-3f06-4a1a-96f6-7ae1b37fdb80")
+	)
+	(fp_line
+		(start 1.36 0.8)
+		(end 1.36 2.81)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2b11ac4a-9738-4f4f-be9f-1b90220c1bfb")
+	)
+	(fp_rect
+		(start -0.25 -1.15)
+		(end 0.25 1.15)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Cmts.User")
+		(uuid "d6ec9462-9a99-4d96-8041-33aea05d9870")
+	)
+	(fp_rect
+		(start -0.1 0.45)
+		(end 0.1 1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Cmts.User")
+		(uuid "ea5fc496-af81-4a6a-9002-b97040d16138")
+	)
+	(fp_rect
+		(start 2.85 -2.95)
+		(end -2.85 2.95)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5d342610-a779-4ea5-94ba-0c9a918a46da")
+	)
+	(fp_poly
+		(pts
+			(xy 1.25 -2.7) (xy -0.625 -2.7) (xy -1.25 -2.075) (xy -1.25 2.7) (xy 1.25 2.7)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "cd6ece38-5e85-4aca-b326-aaba982279c2")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "764fad3a-6e3f-4971-9ad4-16a6fdf6f2e5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -1.95 -1.75 270)
+		(size 1 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "27fe0f63-d3d5-46ec-936d-17e2f36b5b2c")
+	)
+	(pad "2" smd roundrect
+		(at 1.95 0 270)
+		(size 1 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "7eae7d2c-5bf0-4426-9d8d-6e261de55d4b")
+	)
+	(pad "3" smd roundrect
+		(at -1.95 1.75 270)
+		(size 1 1.3)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "61df3572-d4a1-4681-aefe-92a58040d2da")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/Nidec_Copal_CAS-120A.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
